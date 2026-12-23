@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Replace with your deployed URL before production launch
+Sitemap: https://example.com/sitemap.xml
